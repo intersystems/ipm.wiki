@@ -5,7 +5,7 @@
 3. Check if you call a zpm in command line and get the following
 
 `
-USER>zpm  
+USER>zpm\s\s
 zpm: USER>
 `
 
