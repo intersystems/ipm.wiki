@@ -4,8 +4,10 @@
 
 3. Check if you call a zpm in command line and get the following
 
-`USER>zpm `
-`zpm: USER>`
+`
+USER>zpm <br>
+zpm: USER>
+`
 
 You can use ZPM to install modules in any namespace.
  
