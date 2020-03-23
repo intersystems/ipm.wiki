@@ -5,7 +5,7 @@
 3. Check if you call a zpm in command line and get the following
 
 `
-USER>zpm   
+USER>zpm  
 zpm: USER>
 `
 
@@ -13,7 +13,7 @@ You can use ZPM to install modules in any namespace.
  
 4. To get the list of all available modules to install use 
 
-`zpm: USER>search`
+`zpm: USER>search`<br>
 `registry https://pm.community.intersystems.com:`
 `analyzethis 1.1.4`
 `dsw 2.1.41`
