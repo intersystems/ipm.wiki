@@ -1,0 +1,28 @@
+1. Download the latest version of ZPM from the registry
+
+2. Import the zpm.xml into IRIS and compile via any desired way (Managemenet Portal, Studio or Terminal)
+
+3. Check if you call a zpm in command line and get the following
+
+`USER>zpm `
+`zpm: USER>`
+
+You can use ZPM to install modules in any namespace.
+ 
+4. To get the list of all available modules to install use 
+
+`zpm: USER>search`
+`registry https://pm.community.intersystems.com:`
+`analyzethis 1.1.4`
+`dsw 2.1.41`
+`objectscript-package-template 1.0.3`
+
+The Registry pm.community.intersystems.com is used by default.
+
+5. Install or Update a module using install command:
+
+`zpm: USER>install objectscript-package-template`
+`or `
+`zpm: USER>install objectscript-package-template -v`
+
+Key -v (-verbose) produces verbose output from the command.
