@@ -1,5 +1,5 @@
 # About ZPM
-ZPM is a package manager designed to work with applications and modules for [InterSystems IRIS Data Platform](https://www.intersystems.com/products/intersystems-iris/) {:target="_blank"}.
+ZPM is a package manager designed to work with applications and modules for [InterSystems IRIS Data Platform](https://www.intersystems.com/products/intersystems-iris/).
 
 Use ZPM to search, install, upgrade, remove and publish modules. Each module could be an application, framework, tool or technology example build for InterSystems IRIS.
 
