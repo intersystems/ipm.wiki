@@ -10,4 +10,4 @@ Install ZPM Client on your InterSystems IRIS and use it to manage modules.
 * The Registry<br>
 The registry is a database of modules and meta-information surrounding it.
 
-
+Use the menu below for more details:
