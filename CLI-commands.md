@@ -105,3 +105,40 @@ Installs a module available in a configured repository
 `install restforms2`
 <br>Installs the most recent version of **restforms2**  available in any configured repository in the current namespace.
 
+## Uninstall 
+
+Uninstalls a module currently installed locally. This will be prevented if other modules depend on the named module, unless the -force flag is specified.
+
+**Command**: uninstall [flags] <module>
+
+**Flags**:
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-force`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;If specified, the module will be uninstalled even if other modules depend on it.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-f`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-purge`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Purge data from tables during uninstall.
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-quiet`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Produces minimal output from the command.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-q`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-recurse`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Also recursively uninstall dependencies. By default, will not uninstall dependencies that are also required by other installed modules; the -force flag overrides this.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-r`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-verbose`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Produces verbose output from the command.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-v`
+
+**Arguments**
+
+&nbsp;&nbsp;&nbsp;&nbsp;module
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name of a module to uninstall
+
+**Examples**
+
+`uninstall restforms2`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Uninstalls **restforms2** from the current namespace.
+
