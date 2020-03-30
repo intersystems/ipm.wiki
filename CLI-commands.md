@@ -12,7 +12,7 @@ Available commands:
 * quit
 * repo 
 * search
-* uninstall 
+* [uninstall](#uninstall) 
 
 
 ## Config
@@ -140,5 +140,5 @@ Uninstalls a module currently installed locally. This will be prevented if other
 **Examples**
 
 `uninstall restforms2`
-<br>&nbsp;&nbsp;&nbsp;&nbsp;Uninstalls **restforms2** from the current namespace.
+<br>Uninstalls **restforms2** from the current namespace.
 
