@@ -1,32 +1,44 @@
 Available commands: 
 
-* config <action> [<key> [<value>]]
-  Update ZPM settings. The setting is a key-value pair.
+* [config](#config)
+* [help](#help)
 
-  Arguments
-    action
-      One of settings actions: list, get, set, delete
-    key
-      Setting key
-    value
-      Setting value
 
-  Examples
-config set analytics 0
+### Config
+
+Update ZPM settings. The setting is a key-value pair.
+
+Command: `config <action> [<key> [<value>]]`
+
+Arguments:
+    <br>`action` - one of settings actions: list, get, set, delete
+    <br>`key` - setting key
+    <br>`value` - setting value
+
+Examples:
+
+`config set analytics 0`
       Disable collecting analytics data
-config set analytics 1
+
+`config set analytics 1`
       Enable collecting analytics data
-config list
+
+`config list`
       list all settings
-config get analytics
+
+`config get analytics`
       get value for analytics key
-config delete analytics
+
+`config delete analytics`
       reset to default value for analytics key
 
 
-* help [flags] [<command>]
-Alias: ?
-  Displays help information for the shell or a particular command
+### Help
+Displays help information for the shell or a particular command
+
+Command: `help [flags] [<command>]`
+Alias: `?`
+  
 
   Flags
     -markdown
