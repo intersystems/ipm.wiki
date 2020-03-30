@@ -1,6 +1,6 @@
-1. Download the latest version of ZPM from the registry
+1. Download the [latest version](https://pm.community.intersystems.com/packages/zpm/latest/installer) of ZPM from the registry
 
-2. Import the zpm.xml into IRIS and compile via any desired way (Managemenet Portal, Studio or Terminal)
+2. Import the zpm.xml into IRIS and compile via any desired way (Management Portal, Studio or Terminal)
 
 3. Check if you call a zpm in command line and get the following
 
@@ -11,7 +11,7 @@
 
 You can use ZPM to install modules in any namespace.
  
-4. To get the list of all available modules to install use 
+4. To get the list of all available modules use **search** command
 
 ```
     zpm: USER>search
@@ -23,7 +23,7 @@ You can use ZPM to install modules in any namespace.
 
 The Registry pm.community.intersystems.com is used by default.
 
-5. Install or Update a module using install command:
+5. Install or Update a module using **install** command:
 
 ```
     zpm: USER>install objectscript-package-template
