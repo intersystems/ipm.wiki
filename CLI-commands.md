@@ -3,6 +3,16 @@ Available commands:
 * [config](#config)
 * [help](#help)
 * [install](#install)
+* list-dependents 
+* list-installed 
+* load 
+* manage 
+* module-action 
+* orphans 
+* quit
+* repo 
+* search
+* uninstall 
 
 
 ## Config
