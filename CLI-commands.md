@@ -215,7 +215,7 @@ Note that flags appear **after** all actions.
 
 The standard lifecycle phases are:
 * clean: removes all dependencies that are not required by other installed modules and their resources. Dependencies required by other modules will also be removed if the -DClean.Force=1 flag is specified.
-* reload: pulls module source code into the namespace from disk. Does not compile.(style="font-size:bold;")
+* reload: pulls module source code into the namespace from disk. Does not compile.
 * validate: ensures that module API section is up to date, that module resource processor attributes are valid, and that the resources exported to the filesystem (and possible to source control) are consistent with what is in the database.
 * compile: compiles all resources within the module.
 * activate: performs post-compilation installation/configuration steps.
@@ -291,6 +291,114 @@ Exits the package manager shell
 **Command**: `quit`
 
 **Aliases**: `q`, `exit`
+
+
+## Repo
+
+Configures the current namespace to search for modules on a remote server or on the local filesystem.
+
+**Command**: `repo [flags]`
+
+**Alias**: `repository`
+
+**Flags**:
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-app <value>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;When enabling a namespace to serve as a remote repository, specifies the web application to allow web service access.
+    
+&nbsp;&nbsp;&nbsp;&nbsp;`-delete`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Deletes the current namespace's reference to the named repository
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-delete-all`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Deletes all repositories (possibly subject to a type filter: -f, -r, -l)
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-depth <value>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;For filesystem repositories, specifies the depth (number of folders underneath the root) to search for files named module.xml
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-d`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-filesystem`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Create/update a filesystem repository
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-f`, `-fs`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-list`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Lists all repositories (possibly subject to a type filter: -f, -r, -l)
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-list-modules`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;List modules available in the specified repository (-n\[ame]), or in all configured repositories if no repository was specified.
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-local`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Create/update the local namespace cache
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-l`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-name <value>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Namespace-unique name for the module
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-n`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-password <value>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;For remote repositories, specifies the password to use when connecting.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-pass`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-path <value>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;For filesystem repositories, specifies the path to the root directory
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-p`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-prereleases <0/1>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;For any repository, specifies that it should be used to look for prerelease software
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-pre`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-publish <0/1>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;When configuring a remote repository, specifies that publishing of packages to the repository is allowed. When configuring the current namespace with -enable, specifies that publishing is also enabled. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-remote`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Create/update a remote server repository
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-r`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-reset-defaults`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Reset to default remote repository
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-snapshots <0/1>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;For any repository, specifies that it should be used to look for snapshot builds (i.e., those with a semantic version ending in '+snapshot', indicating a 'latest' build of a particular version).
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): -s
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-type <value>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Subclass of %ZPM.PackageManager.Client.ServerDefinition to create/modify/delete or implementation of %ZPM.PackageManager.Core.IPackageService or %ZPM.PackageManager.Core.IPublishService to enable/disable
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-t`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-url <value>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;For remote repositories, specifies the URL for package retrieval web services.
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-username <value>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;For remote repositories, specifies the username to use when connecting.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-user`
+
+**Examples**
+
+`repo -list`
+<br>List all repositories
+
+`repo -delete-all`
+<br>Delete all repositories
+
+`repo -name LocalFiles -snapshots 1 -fs -depth 2 -path C:\MyWorkspace\RootModuleDir\`
+<br>Create a repository pointing to the filesystem with name LocalFiles, accepting snapshots, looking for files named module.xml up to 2 directories deep in C:\MyWorkspace\RootModuleDir\
+
+`repo -n LocalFiles -delete`
+<br>Delete the repository named "LocalFiles"
+
+`repo -n AppModules -list-modules`
+<br>Lists all modules (and versions) available from the repository named "AppModules"
+
+`repo -r -n registry -reset-defaults`
+<br>Lists all modules (and versions) available from the repository named "AppModules"
+
+
+
+
+
+
+
+
+
 
 
 ## Search
