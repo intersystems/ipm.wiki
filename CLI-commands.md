@@ -7,7 +7,7 @@ Available commands:
 * list-installed 
 * [load](#load) 
 * module-action 
-* orphans 
+* [orphans](#orphans) 
 * [quit](#quit)
 * repo 
 * [search](#search)
@@ -140,7 +140,20 @@ Loads a module from the specified directory or archive into the current namespac
 
 
 
+## Orphans
 
+Lists resources in the current namespace's default code database that are not part of any module.
+
+**Command**: `orphans [flags]`
+
+**Flags**:
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-type <value>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Type (e.g., extension) of resource to show; if unspecified, all types are included.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-t`
+
+**Examples**:
+`orphans -type CLS`
 
 
 
