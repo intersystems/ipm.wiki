@@ -6,7 +6,7 @@ Available commands:
 * [list-dependents](#list-dependents) 
 * [list-installed](#list-installed) 
 * [load](#load) 
-* module-action 
+* [module-action](#module-action) 
 * [orphans](#orphans) 
 * [quit](#quit)
 * repo 
@@ -201,6 +201,64 @@ Loads a module from the specified directory or archive into the current namespac
 `load -dev -verbose C:\module\root\path\module-0.0.1.tgz`
 <br>&nbsp;&nbsp;&nbsp;&nbsp;Loads the module described in C:\module\root\path\module.xml in developer mode and with verbose output.
 
+## Module-action
+
+Performs operations on modules - compiling, running tests, packaging/registering, etc.
+
+`module-action <module> <actions> [flags]`
+
+You can use this by starting a command with the module name.
+
+`<module> <actions> [flags]`
+
+Note that flags appear **after** all actions.
+
+The standard lifecycle phases are:
+* clean: removes all dependencies that are not required by other installed modules and their resources. Dependencies required by other modules will also be removed if the -DClean.Force=1 flag is specified.
+* reload: pulls module source code into the namespace from disk. Does not compile.
+* validate: ensures that module API section is up to date, that module resource processor attributes are valid, and that the resources exported to the filesystem (and possible to source control) are consistent with what is in the database.
+* compile: compiles all resources within the module.
+* activate: performs post-compilation installation/configuration steps.
+* test: runs any unit tests associated with the module, in the current namespace.
+* package: exports the module's resources and bundles them into a module artifact (.tgz file).
+* verify: installs that artifact in a separate namespace, then runs integration tests (if any).
+* register: saves that artifact into the current namespace's module cache. This is accessible to other instances configured to look at the current namespace as a module repository.
+* publish: saves that artifact to the repository for which deployment is enabled. Currently, there may only be one of these per namespace.
+
+**Flags**:
+&nbsp;&nbsp;&nbsp;&nbsp;`-dev`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Sets the DeveloperMode flag for the module's lifecycle. Key consequences of this are that ^Sources will be configured for resources in the module, and installer methods will be called with the dev mode flag set.
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-only`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Only runs the specified phase(s), rather than also running predecessors.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): -o
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-quiet`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Produces minimal output from the command.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-q`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-verbose`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Produces verbose output from the command.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-v`
+
+**Arguments**:
+
+&nbsp;&nbsp;&nbsp;&nbsp;module
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name of module on which to perform lifecycle actions
+
+&nbsp;&nbsp;&nbsp;&nbsp;actions
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Space-delimited list of module lifecycle phases to run
+
+**Examples**:
+
+`module-action MyModuleName compile`
+<br>Compiles the module named "MyModuleName"
+
+`MyModuleName clean register`
+<br>Performs multiple actions on the module named "MyModuleName"; "clean" deletes all of its dependenices, and "install" will then re-download them, package the module, and register it in the current namespace's module cache.
+
+`MyUIModule compile -v -Dmyparam=42`
+<br>Compiles the module named MyUIModule with verbose output and pParams("myparam") (passed to all lifecycle phases) set to 42.
 
 
 ## Orphans
