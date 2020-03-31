@@ -226,6 +226,7 @@ The standard lifecycle phases are:
 * publish: saves that artifact to the repository for which deployment is enabled. Currently, there may only be one of these per namespace.
 
 **Flags**:
+
 &nbsp;&nbsp;&nbsp;&nbsp;`-dev`
 <br>&nbsp;&nbsp;&nbsp;&nbsp;Sets the DeveloperMode flag for the module's lifecycle. Key consequences of this are that ^Sources will be configured for resources in the module, and installer methods will be called with the dev mode flag set.
 
