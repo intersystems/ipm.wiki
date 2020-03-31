@@ -125,10 +125,10 @@ Lists modules dependent on the specified module
 **Arguments**:
 
 &nbsp;&nbsp;&nbsp;&nbsp;module
-<br>&nbsp;&nbsp;&nbsp;&nbsp;Name of module for which dependent modules will be found
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name of module for which dependent modules will be found
 
 &nbsp;&nbsp;&nbsp;&nbsp;version
-<br>&nbsp;&nbsp;&nbsp;&nbsp;Version of the module for which dependent modules will be found (in all configured repositories)
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Version of the module for which dependent modules will be found (in all configured repositories)
 
 **Examples**:
 
