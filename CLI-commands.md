@@ -11,7 +11,7 @@ Available commands:
 * orphans 
 * quit
 * repo 
-* search
+* [search](#search)
 * [uninstall](#uninstall) 
 
 
@@ -123,7 +123,7 @@ Shows all modules in current registry
 
 Uninstalls a module currently installed locally. This will be prevented if other modules depend on the named module, unless the -force flag is specified.
 
-**Command**: uninstall [flags] <module>
+**Command**: `uninstall [flags] <module>`
 
 **Flags**:
 
