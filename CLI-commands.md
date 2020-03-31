@@ -9,7 +9,7 @@ Available commands:
 * manage 
 * module-action 
 * orphans 
-* quit
+* quit(#quit)
 * repo 
 * [search](#search)
 * [uninstall](#uninstall) 
@@ -104,6 +104,26 @@ Installs a module available in a configured repository
 
 `install restforms2`
 <br>Installs the most recent version of **restforms2**  available in any configured repository in the current namespace.
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Quit
+
+Exits the package manager shell
+
+**Command**: `quit`
+
+**Aliases**: `q`, `exit`
 
 
 ## Search
