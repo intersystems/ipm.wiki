@@ -215,7 +215,7 @@ Note that flags appear **after** all actions.
 
 The standard lifecycle phases are:
 * clean: removes all dependencies that are not required by other installed modules and their resources. Dependencies required by other modules will also be removed if the -DClean.Force=1 flag is specified.
-* reload: pulls module source code into the namespace from disk. Does not compile.
+* reload: pulls module source code into the namespace from disk. Does not compile.(style="font-size:bold;")
 * validate: ensures that module API section is up to date, that module resource processor attributes are valid, and that the resources exported to the filesystem (and possible to source control) are consistent with what is in the database.
 * compile: compiles all resources within the module.
 * activate: performs post-compilation installation/configuration steps.
