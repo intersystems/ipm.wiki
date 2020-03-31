@@ -5,8 +5,7 @@ Available commands:
 * [install](#install)
 * list-dependents 
 * list-installed 
-* load 
-* manage 
+* [load](#load) 
 * module-action 
 * orphans 
 * [quit](#quit)
@@ -105,6 +104,39 @@ Installs a module available in a configured repository
 `install restforms2`
 <br>Installs the most recent version of **restforms2**  available in any configured repository in the current namespace.
 
+## Load
+
+Loads a module from the specified directory or archive into the current namespace. Dependencies are also loaded automatically, provided that they can be found in repositories configured with the 'repo' command.
+
+**Command**: `load [flags] <path>`
+
+**Flags**:
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-dev`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Sets the DeveloperMode flag for the module's lifecycle. Key consequences of this are that ^Sources will be configured for resources in the module, and installer methods will be called with the dev mode flag set.
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-quiet`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Produces minimal output from the command.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-q`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-verbose`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Produces verbose output from the command.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-v`
+
+**Arguments**:
+
+&nbsp;&nbsp;&nbsp;&nbsp;path
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Directory on the local filesystem, containing a file named module.xml
+
+**Examples**:
+
+`load C:\module\root\path\`<br>
+`load C:\module\root\path\module-0.0.1.tgz`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Loads the module described in C:\module\root\path\module.xml
+
+`load -dev -verbose C:\module\root\path\`<br>
+`load -dev -verbose C:\module\root\path\module-0.0.1.tgz`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Loads the module described in C:\module\root\path\module.xml in developer mode and with verbose output.
 
 
 
