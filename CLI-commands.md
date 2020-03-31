@@ -9,7 +9,7 @@ Available commands:
 * [module-action](#module-action) 
 * [orphans](#orphans) 
 * [quit](#quit)
-* repo 
+* [repo](#repo) 
 * [search](#search)
 * [uninstall](#uninstall) 
 
