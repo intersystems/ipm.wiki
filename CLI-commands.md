@@ -105,6 +105,20 @@ Installs a module available in a configured repository
 `install restforms2`
 <br>Installs the most recent version of **restforms2**  available in any configured repository in the current namespace.
 
+
+## Search
+
+Shows all modules in current registry
+
+**Command**: `search`
+
+**Alias**: `find`
+
+**Examples**:
+
+`search`
+<br>Shows all modules in current registry
+
 ## Uninstall 
 
 Uninstalls a module currently installed locally. This will be prevented if other modules depend on the named module, unless the -force flag is specified.
