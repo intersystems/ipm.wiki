@@ -3,7 +3,7 @@ Available commands:
 * [config](#config)
 * [help](#help)
 * [install](#install)
-* list-dependents 
+* [list-dependents](#list-dependents) 
 * list-installed 
 * [load](#load) 
 * module-action 
@@ -103,6 +103,47 @@ Installs a module available in a configured repository
 
 `install restforms2`
 <br>Installs the most recent version of **restforms2**  available in any configured repository in the current namespace.
+
+## List-dependents
+
+Lists modules dependent on the specified module
+
+**Command**: `list-dependents [flags] <module> [<version>]`
+
+**Alias**: `dependents`
+
+**Flags**:
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-repos <value>`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Comma-separated list of repository names to search in. If unspecified, the version of the module in the current namespace will be used instead.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-r`
+
+&nbsp;&nbsp;&nbsp;&nbsp;`-tree`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;If specified, show as a tree (rather than a flattened list)
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-t`
+
+**Arguments**:
+
+&nbsp;&nbsp;&nbsp;&nbsp;module
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Name of module for which dependent modules will be found
+
+&nbsp;&nbsp;&nbsp;&nbsp;version
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Version of the module for which dependent modules will be found (in all configured repositories)
+
+**Examples**:
+
+`list-dependents HS.JSON`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Lists all currently-installed modules dependent on the currently-installed 'HS.JSON' version
+
+`list-dependents -repos AppModules HS.JSON`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Lists all modules in the 'AppModules' repository dependent on all 'HS.JSON' versions.
+
+`dependents -t -r AppModules HS.JSON 0.0.1+snapshot`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Lists all modules in the 'AppModules' repository dependent on 'HS.JSON' version '0.0.1+snapshot', as a tree.
+
+
+
+
 
 ## Load
 
