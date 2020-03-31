@@ -4,7 +4,7 @@ Available commands:
 * [help](#help)
 * [install](#install)
 * [list-dependents](#list-dependents) 
-* list-installed 
+* [list-installed](#list-installed) 
 * [load](#load) 
 * module-action 
 * [orphans](#orphans) 
@@ -140,6 +140,28 @@ Lists modules dependent on the specified module
 
 `dependents -t -r AppModules HS.JSON 0.0.1+snapshot`
 <br>&nbsp;&nbsp;&nbsp;&nbsp;Lists all modules in the 'AppModules' repository dependent on 'HS.JSON' version '0.0.1+snapshot', as a tree.
+
+
+
+
+
+## list-installed
+
+Lists modules installed in the current namespace
+
+**Command**: `list-installed [flags]`
+**Alias**: `list`
+
+**Flags**
+&nbsp;&nbsp;&nbsp;&nbsp;`-tree`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;If specified, show dependency tree for installed modules
+<br>&nbsp;&nbsp;&nbsp;&nbsp;alias(es): `-t`
+
+**Examples**
+`list-installed -tree`
+<br>&nbsp;&nbsp;&nbsp;&nbsp;Shows all installed modules in tree format.
+
+
 
 
 
