@@ -15,8 +15,7 @@
         </ModuleReference>
       </Dependencies>
       <Defaults>
-        <Default Name="count" Value="7" />
-        <Default Name="str" Value="test string" />        
+        <Default Name="count" Value="7" />       
       </Defaults>
       <SourcesRoot>src</SourcesRoot>
       <Resource Name="Demo.PKG"/>
@@ -27,7 +26,7 @@
         <Invoke Class="Demo.First" Method="Populate"></Invoke>
         <Invoke Class="Demo.First" Method="Populate">
           <Arg>${count}</Arg>
-          <Arg>${str}</Arg>
+          <Arg>test string</Arg>
         </Invoke>
       </Invokes>
 
