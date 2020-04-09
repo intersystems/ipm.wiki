@@ -80,5 +80,15 @@ Module version
 
 6. `<Dependencies>`
 Module dependencies, specify each dependent module in `<ModuleReference>` element.<br>
-In dependant module `Version` element you can specify an exact version (1.2.36) or use star for any version.<br>
+In dependant module `Version` element you can specify an exact version (1.2.36) or use asterisk.<br>
 `<Version>2.2.*</Version>` - means the latest version grater than 2.2.0 and less then 2.3.0
+
+7. `<Defaults>` 
+Contains one or more custom parameters with their default values<br>
+You can use these parameters to transfer data to the module installer during installation.
+If you define a parameter<br>
+`<Default Name="count" Value="7" />`<br>
+you can pass a parameter value in install or load command
+`zpm: USER>install demo-module -Dzpm.count=12`
+
+
