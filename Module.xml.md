@@ -71,24 +71,33 @@ In name attribute specify your module name with .ZPM suffix<br>
 3. `<Module>` - contains all module metadata elements
 
 4. `<Name>`<br>
-Module name, don't use whitespace characters
+Module name, don't use whitespace characters<br>
 `<Name>demo-module</Name>`
 
 5. `<Version>1.0.0</Version>`<br>
-Module version
+Module version<br>
 `<Version>1.0.0</Version>`
 
-6. `<Dependencies>`
+6. `<Dependencies>`<br>
 Module dependencies, specify each dependent module in `<ModuleReference>` element.<br>
 In dependant module `Version` element you can specify an exact version (1.2.36) or use asterisk.<br>
 `<Version>2.2.*</Version>` - means the latest version grater than 2.2.0 and less then 2.3.0
 
-7. `<Defaults>` 
+7. `<Defaults>` (starting from ZPM version 0.2)<br>
 Contains one or more custom parameters with their default values<br>
 You can use these parameters to transfer data to the module installer during installation.
 If you define a parameter<br>
 `<Default Name="count" Value="7" />`<br>
 you can pass a parameter value in install or load command
 `zpm: USER>install demo-module -Dzpm.count=12`
+
+8. `<SourcesRoot>`<br>
+Specify the directory where code of the module is placed<br>
+`<SourcesRoot>src</SourcesRoot>`
+
+9. `<Resource>`<br>
+
+
+
 
 
