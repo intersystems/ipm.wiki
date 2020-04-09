@@ -60,3 +60,25 @@
 
 
 ```
+
+## Elements
+1. `<Export generator="Cache" version="25">` - root element
+
+2. `<Document>`<br>
+In name attribute specify your module name with .ZPM suffix<br>
+`<Document name="demo-module.ZPM">`
+
+3. `<Module>` - contains all module metadata elements
+
+4. `<Name>`<br>
+Module name, don't use whitespace characters
+`<Name>demo-module</Name>`
+
+5. `<Version>1.0.0</Version>`<br>
+Module version
+`<Version>1.0.0</Version>`
+
+6. `<Dependencies>`
+Module dependencies, specify each dependent module in `<ModuleReference>` element.<br>
+In dependant module `Version` element you can specify an exact version (1.2.36) or use star for any version.<br>
+`<Version>2.2.*</Version>` - means the latest version grater than 2.2.0 and less then 2.3.0
