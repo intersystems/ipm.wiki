@@ -100,6 +100,12 @@ Specify the directory where code of the module is placed<br>
 10. `<Invokes>`<br>
 Each `<Invoke>` indicates which Classmethod should be called at the module configuration stage (during installation)<br>
 Specify method arguments with `<Arg>` if necessary.
+```
+<Invoke Class="Demo.First" Method="Populate">
+    <Arg>${count}</Arg>
+    <Arg>stringvalue</Arg>
+</Invoke>
+```
           
 
 
