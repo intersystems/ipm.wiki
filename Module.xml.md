@@ -21,6 +21,7 @@
       <Resource Name="Demo.PKG"/>
       <Resource Name="REST.Dispatch.CLS"/>
       <Resource Name="Demo.test.GBL"/>
+      <Resource Name="Myapp.MAC" />
       <SystemSetting Name="CSP.DefaultFileCharset" Value="UTF-8"/>
       <Invokes>
         <Invoke Class="Demo.First" Method="Populate"></Invoke>
@@ -96,6 +97,20 @@ Specify the directory where code of the module is placed<br>
 `<SourcesRoot>src</SourcesRoot>`
 
 9. `<Resource>`<br>
+Use the following suffixes for different types of resources:
+
+* .PKG - Package
+* .CLS - Class
+* .INC - Include
+* .MAC - Routine
+* .LOC - LocalizedErrorMessages
+* .GBL - Global
+* .DFI - DeepSee Item
+* <nosuffix> - document 
+
+
+10. `<UnitTest>`<br>
+
 
 10. `<Invokes>`<br>
 Each `<Invoke>` indicates which Classmethod should be called at the module configuration stage (during installation)<br>
