@@ -106,6 +106,9 @@ Specify method arguments with `<Arg>` if necessary.
     <Arg>stringvalue</Arg>
 </Invoke>
 ```
+
+11. `<CSPApplication>`
+Each `<CSPApplication>` defines a web application. Use attributes as they are described [here](https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GCI_manifest)
           
 
 
