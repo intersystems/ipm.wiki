@@ -94,6 +94,7 @@ you can pass a parameter value in install or load command
 
 8. `<SourcesRoot>`<br>
 Specify the directory where code of the module is placed<br>
+This element is required<br>
 `<SourcesRoot>src</SourcesRoot>`
 
 9. `<Resource>`<br>
@@ -108,11 +109,25 @@ Use the following suffixes for different types of resources:
 * .DFI - DeepSee Item
 * <nosuffix> - document 
 
+Use default folders in /src:
+
+* /cls - for your Classes (.PKG, CLS)
+* /mac - for your Routines
+* /inc - for Include
+
+or specify Directory attribute
+
+```   
+      <SourcesRoot>src</SourcesRoot>
+      <Resource Name="REST.Dispatch.CLS" />
+      <Resource Name="Myapp.MAC" Directory="newmac"/>
+```
 
 10. `<UnitTest>`<br>
+`<UnitTest Name="/tests/unit_tests/" Package="Test.PM.Unit" Phase="test"/>`
 
 
-10. `<Invokes>`<br>
+11. `<Invokes>`<br>
 Each `<Invoke>` indicates which Classmethod should be called at the module configuration stage (during installation)<br>
 Specify method arguments with `<Arg>` if necessary.
 ```
