@@ -2,6 +2,9 @@
 
 2. Import the zpm.xml into IRIS and compile via any desired way (Management Portal, Studio or Terminal)
 
+> If you are using InterSystems IRIS Community Edition in Docker, you can use 
+> `intersystemsdc/iris-community:2020.1.0.209.0-zpm` Image, which already includes ZPM
+
 3. Check if you call a zpm in command line and get the following
 
 ```
