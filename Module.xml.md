@@ -21,7 +21,8 @@
       <Resource Name="Demo.PKG"/>
       <Resource Name="REST.Dispatch.CLS"/>
       <Resource Name="Demo.test.GBL"/>
-      <Resource Name="Myapp.MAC" />
+      <Resource Name="Myapp.MAC" Directory="newmac"/>
+      <UnitTest Name="/tests/unit_tests/" Package="Test.Unit" Phase="test"/>
       <SystemSetting Name="CSP.DefaultFileCharset" Value="UTF-8"/>
       <Invokes>
         <Invoke Class="Demo.First" Method="Populate"></Invoke>
@@ -124,7 +125,7 @@ or specify Directory attribute
 ```
 
 10. `<UnitTest>`<br>
-`<UnitTest Name="/tests/unit_tests/" Package="Test.PM.Unit" Phase="test"/>`
+`<UnitTest Name="/tests/unit_tests/" Package="Test.Unit" Phase="test"/>`
 
 
 11. `<Invokes>`<br>
