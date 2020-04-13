@@ -83,7 +83,9 @@ Module version<br>
 6. `<Dependencies>`<br>
 Module dependencies, specify each dependent module in `<ModuleReference>` element.<br>
 In dependant module `Version` element you can specify an exact version (1.2.36) or use asterisk.<br>
-`<Version>2.2.*</Version>` - means the latest version grater than 2.2.0 and less then 2.3.0
+`<Version>2.2.*</Version>` - means the latest version grater than 2.2.0 and less then 2.3.0<br>
+`<Version>*</Version>` - means the latest version<br>
+
 
 7. `<Defaults>` (starting from ZPM version 0.2)<br>
 Contains one or more custom parameters with their default values<br>
