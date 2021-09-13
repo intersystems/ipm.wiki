@@ -1,4 +1,4 @@
-* [Getting started](https://github.com/intersystems-community/zpm/wiki/Getting-started)
+* [Getting started](01.-Getting-started)
 * [CLI commands](02.-CLI-commands)
-* [Module.xml](https://github.com/intersystems-community/zpm/wiki/03.-Module.xml)
-* [Docker Images](https://github.com/intersystems-community/zpm/wiki/04.-Docker-Images)
+* [Module.xml](03.-Module.xml)
+* [Docker Images](04.-Docker-Images)
