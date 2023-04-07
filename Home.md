@@ -1,7 +1,7 @@
-# About ZPM
-ZPM is a package manager designed to work with applications and modules for [InterSystems IRIS Data Platform](https://www.intersystems.com/products/intersystems-iris/).
+# About IPM
+IPM is a package manager designed to work with applications and modules for [InterSystems IRIS Data Platform](https://www.intersystems.com/products/intersystems-iris/). It began under the name ZPM, so many commands still go under that name.
 
-Use ZPM to search, install, upgrade, remove and publish modules. Each module could be an application, framework, tool or technology example build for InterSystems IRIS. 
+Use IPM to search, install, upgrade, remove and publish modules. Each module could be an application, framework, tool or technology example build for InterSystems IRIS. 
 With ZPM you can install:
 * ObjectScript classes and routines
 * Frontend applications
@@ -12,9 +12,9 @@ With ZPM you can install:
 
 **Important!** You need to follow [the naming convention](https://community.intersystems.com/post/objectscript-package-manager-naming-convention) for ObjectScript class names in order to avoid conflicts during the installation.
 
-ZPM consists of two components:
-* the ZPM Client (Command Line Interface, CLI)<br>
-Install ZPM Client on your InterSystems IRIS and use it to manage modules.
+IPM consists of two components:
+* the IPM Client (Command Line Interface, CLI)<br>
+Install IPM Client on your InterSystems IRIS and use it to manage modules.
 
 * The Registry<br>
 The registry is a database of modules and meta-information surrounding it.
