@@ -2,7 +2,7 @@
 IPM is a package manager designed to work with applications and modules for [InterSystems IRIS Data Platform](https://www.intersystems.com/products/intersystems-iris/). It began under the name ZPM, so many commands still go under that name.
 
 Use IPM to search, install, upgrade, remove and publish modules. Each module could be an application, framework, tool or technology example build for InterSystems IRIS. 
-With ZPM you can install:
+With IPM you can install:
 * ObjectScript classes and routines
 * Frontend applications
 * Interoperability applications
