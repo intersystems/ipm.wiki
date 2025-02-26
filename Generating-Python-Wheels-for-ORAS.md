@@ -10,8 +10,8 @@ source my-env-name/bin/activate
 oras==0.1.30
 charset_normalizer<3
 ```
-3. Run the following command
-```
+3. Run the following command to download the wheels into a `wheels/` folder
+```bash
 python3 -m pip download -r requirements.txt -d wheels
 ```
 4. The generated wheel files will be downloaded to `wheels/` folder
