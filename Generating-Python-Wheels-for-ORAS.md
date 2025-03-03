@@ -5,7 +5,7 @@ Staring at IPM v0.10, ORAS registries are supported. The core functionality of i
 python3 -m venv my-env-name
 source my-env-name/bin/activate
 ```
-2. Change directory to the <repo>/wheels folder and remove all `*whl` files if existent. There should be a `requirements.txt` file in the folder that can be used to generate wheels.
+2. Change directory to the `<repo>/wheels` folder and remove all `*whl` files if existent. There should be a `requirements.txt` file in the folder that can be used to generate wheels.
 ```bash
 cd <ipm-repo>/wheels
 rm -rf *whl
