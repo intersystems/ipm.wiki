@@ -12,7 +12,7 @@ charset_normalizer<3
 ```
 3. Run the following command to download the wheels into a `wheels/` folder
 ```bash
-python3 -m pip download -r requirements.txt -d wheels
+python3 -m pip wheel --no-deps -r requirements.txt
 ```
 4. The generated wheel files will be downloaded to `wheels/` folder
 5. Check that all wheels end with suffix `-py3-none-any.whl`, with the execption of `rpds-py`. Copy all wheels except the one for `rpds-py` to the IPM repo folder.
