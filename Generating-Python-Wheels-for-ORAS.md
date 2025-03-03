@@ -5,17 +5,17 @@ Staring at IPM v0.10, ORAS registries are supported. The core functionality of i
 python3 -m venv my-env-name
 source my-env-name/bin/activate
 ```
-2. Create a requirements.txt file containing the following content
+2. Change directory to the <repo>/wheels folder and remove all `*whl` files if existent. There should be a `requirements.txt` file in the folder that can be used to generate wheels.
 ```
-oras==0.1.30
-charset_normalizer<3
+cd <ipm-repo>/wheels
+rm -rf *whl
 ```
 3. Run the following command to download the wheels into a `wheels/` folder
 ```bash
 python3 -m pip wheel --no-deps -r requirements.txt
 ```
 4. The generated wheel files will be downloaded to `wheels/` folder
-5. Check that all wheels end with suffix `-py3-none-any.whl`, with the execption of `rpds-py`. Copy all wheels except the one for `rpds-py` to the IPM repo folder.
+5. Check that all wheels end with suffix `-py3-none-any.whl`.
 6. `rpds-py` is included in IPM via a pure python implementation `rpds.py` that will be copied to `<iris>/lib/python/` folder. When users install the real `rpds-py` package, it will be placed in `<iris>/mgr/python`, which supersedes this.
 
 **Note: the wheel files shouldn't need to be updated with the exception of `certifi`, which includes a TLS root certificate**. The current certificate won't expire until 2028. If a user has the need to use TLS, they probably has access to pypi.org and can update the `certifi` easily. 
