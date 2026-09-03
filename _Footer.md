@@ -7,6 +7,7 @@
 * [06. Installing WSGI Application](06.-Installing-WSGI-Application)
 * [07. Managing Embedded Python Dependencies](07.-Managing-Embedded-Python-Dependencies)
 * [08. Updating an IPM Module (IPM v0.10.4)](08.-Updating-an-IPM-Module-(IPM-v0.10.4)-[Experimental])
+* [09. Diagnostics and Troubleshooting](09.-Diagnostics-and-Troubleshooting)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Generating Python Wheels for ORAS](Generating-Python-Wheels-for-ORAS)
 * [Installation Patterns](Installation-Patterns)
